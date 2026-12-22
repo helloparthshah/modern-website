@@ -3,7 +3,7 @@
         "title": "NAAMSE",
         "start": "Jan 2026",
         "end": "Present",
-        "description": "Built the core of an evolutionary AI red-teaming framework that uses genetic algorithms to mutate prompt-injection attacks.\n2nd place out of 1,500+ submissions at Berkeley RDI's AgentX competition. Later forked by Mozilla's 0din team.",
+        "description": "Built the core of an evolutionary AI red-teaming framework that uses genetic algorithms to mutate prompt-injection attacks.\n2nd place in the Agent Safety track at Berkeley RDI's AgentX competition (1,500+ submissions overall). Poster at the ICLR 2026 Agents in the Wild workshop. Later forked by Mozilla's 0din team.",
         "skills": [
             "Python",
             "Agentic AI",
@@ -23,7 +23,7 @@
         "title": "Kiwi",
         "start": "July 2026",
         "end": "Oct 2026",
-        "description": "Built Kiwi's decentralized inference engine, which splits an LLM across a swarm of small machines and streams activations between them peer-to-peer over libp2p.\nHandles machines joining and dropping out with VRAM-aware layer assignment, heartbeat-based eviction, rerouting and paged KV cache management.\nBuilt decentralized LoRA fine-tuning on top of it as part of the team: 43% faster on 7 workers with instant recovery when a worker drops. Published at the NeurIPS 2026 CODEC-FM workshop.",
+        "description": "Built Kiwi's decentralized inference engine, which splits an LLM across a swarm of small machines and streams activations between them peer-to-peer over libp2p.\nHandles machines joining and dropping out with VRAM-aware layer assignment, heartbeat-based eviction, rerouting and paged KV cache management.\nBuilt decentralized LoRA fine-tuning on top of it as part of the team: 43% faster on 7 workers with instant recovery when a worker drops. Accepted as a poster at the NeurIPS 2026 CODEC-FM workshop.",
         "skills": [
             "Python",
             "PyTorch",
@@ -39,8 +39,8 @@
     },
     {
         "title": "HASHIRU",
-        "start": "Jan 2026",
-        "end": "March 2026",
+        "start": "April 2025",
+        "end": "June 2025",
         "description": "Built a budget-aware multi-agent framework where a 'CEO' agent manages specialized 'employee' agents.\nKeeps compute, inference cost and token usage within budget across parallel agents.",
         "skills": [
             "Python",

@@ -20,15 +20,15 @@
         "link": "https://openreview.net/forum?id=wOg6YrFgbA"
     },
     {
-        "title": "NAAMSE: Evolutionary Security Evaluation Framework for Agents",
+        "title": "NAAMSE: Framework for Evolutionary Security Evaluation of Agents",
         "authors": [
+            "Kunal Pai",
             "Parth Shah",
-            "Harshil Patel",
-            "Kunal Pai"
+            "Harshil Patel"
         ],
         "type": "paper",
-        "description": "Introduces NAAMSE, an evolutionary AI red-teaming framework and fuzzer designed to test LLM agents for security and utility. The framework utilizes genetic algorithms for real-time attack mutation, balancing Attack Success Rate (ASR) and False Positive Rate (FPR) to mitigate the 'over-blocking' problem in agentic systems. Recognized with 2nd place at the Berkeley RDI AgentX competition.",
-        "conference": "arXiv / Berkeley RDI AgentX",
+        "description": "Introduces NAAMSE, an evolutionary AI red-teaming framework and fuzzer designed to test LLM agents for security and utility. The framework utilizes genetic algorithms for real-time attack mutation, balancing Attack Success Rate (ASR) and False Positive Rate (FPR) to mitigate the 'over-blocking' problem in agentic systems. Won 2nd place in the Agent Safety track at Berkeley RDI's AgentX competition.",
+        "conference": "ICLR 2026 Workshop: Agents in the Wild",
         "tags": [
             "AI Security",
             "Red-Teaming",
