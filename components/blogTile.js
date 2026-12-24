@@ -11,7 +11,7 @@ import remarkSlug from "remark-slug";
 import remarkFrontmatter from 'remark-frontmatter';
 import placeholder from "/public/images/placeholder.png"
 
-export default function BlogTile({ blog }) {
+export default function BlogTile({ blog, basePath = "/blogs" }) {
     function readingTime(text) {
         const wpm = 225;
         const words = text.trim().split(/\s+/).length;
@@ -23,7 +23,7 @@ export default function BlogTile({ blog }) {
     }
     const authors = blog.metadata.authors ?? [];
     return (
-        <Link href={`/blogs/${blog.name}`} className="ps-card blog-card" key={blog.name}>
+        <Link href={`${basePath}/${blog.name}`} className="ps-card blog-card" key={blog.name}>
             <div className="blog-card-body">
                 <div className="ps-muted small mb-1">
                     {authors.join(", ")}

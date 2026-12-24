@@ -1,6 +1,7 @@
 {
     "email": "helloparthshah+contact@gmail.com",
     "name": "Parth Shah",
+    "url": "https://helloparthshah.vercel.app",
     "intro": "I'm a Software Development Engineer 2 at Amazon, working on agentic systems and infrastructure. Right now I'm leading a cross-org effort to automate ticket investigation with AI agents, and building core pieces of World Catalog, Amazon's agent-first global catalog. Outside work, I co-created NAAMSE and HASHIRU, two open-source frameworks for AI red-teaming and budget-aware multi-agent orchestration. I studied Computer Science and Engineering at UC Davis.",
     "image": "/images/parth.jpeg",
     "footerLinks": {
@@ -16,6 +17,11 @@
             "eyebrow": "Writing",
             "title": "Blogs",
             "subtitle": "Notes on projects, experiments and whatever else I'm building."
+        },
+        "stories": {
+            "eyebrow": "True cybercrime",
+            "title": "Cybercrime Stories",
+            "subtitle": "True cases in a few hundred words: the first clue, the trace, the mistake and the outcome. Compiled with Claude, with sources."
         },
         "about": {
             "eyebrow": "About this site",

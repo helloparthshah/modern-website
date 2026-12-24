@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 
-export default function Metadata({ metadata }) {
+export default function Metadata({ metadata, backHref = "/blogs", backLabel = "All blogs", searchable = true }) {
     const date = metadata.date
         ? new Date(metadata.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
         : '';
@@ -9,14 +9,16 @@ export default function Metadata({ metadata }) {
 
     return (
         <header className="post-header">
-            <Link href="/blogs" className="post-back">← All blogs</Link>
+            <Link href={backHref} className="post-back">← {backLabel}</Link>
             <div className="post-header-grid">
                 <div>
                     <h1 className="page-title">{metadata.title}</h1>
                     <div className="ps-muted mb-2">
                         {authors.map((author, index) => (
                             <span key={index}>
-                                <Link href={`/blogs/?query=${author}`} className="post-author">{author}</Link>
+                                {searchable
+                                    ? <Link href={`/blogs/?query=${author}`} className="post-author">{author}</Link>
+                                    : author}
                                 {index < authors.length - 1 ? ", " : ""}
                             </span>
                         ))}
@@ -24,7 +26,9 @@ export default function Metadata({ metadata }) {
                     </div>
                     {metadata.description && <p className="page-subtitle ps-muted">{metadata.description}</p>}
                     <div>
-                        {(metadata.tags ?? []).map((tag) => (
+                        {(metadata.tags ?? []).map((tag) => !searchable ? (
+                            <span key={tag} className="ps-chip">{tag}</span>
+                        ) : (
                             <Link key={tag} href={`/blogs/?query=${tag}`} className="ps-chip text-decoration-none">
                                 {tag}
                             </Link>
